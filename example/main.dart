@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:metro_map/metro_map.dart';
 
 void main() => runApp(const ExampleApp());

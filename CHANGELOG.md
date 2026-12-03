@@ -1,3 +1,8 @@
+## 0.2.0
+
+- **BREAKING**: migrated from `package:flutter/material.dart` to `package:material_ui/material_ui.dart`. Apps must use `material_ui` too: `material_ui` and `flutter/material` have separate `Theme`/`ThemeData` types, so the map would not pick up an app theme from `flutter/material`.
+- Requires Dart `^3.13.0` and Flutter `>=3.47.0`.
+
 ## 0.1.2
 
 - README: image links point at the `master` branch, so they show on pub.dev.

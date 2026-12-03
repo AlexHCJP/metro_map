@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:metro_map/src/layout.dart';
 
 /// Linked [items] as a metro map: stations are items, rows are the distance
